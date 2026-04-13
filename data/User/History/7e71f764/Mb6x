@@ -1,9 +1,0 @@
-[core]
-	repositoryformatversion = 0
-	filemode = true
-	bare = false
-	logallrefupdates = true
-git config --global user.name "vmsecuriti2-collab"
-
-git config --global user.email "vmsecuriti2@gmail.com"
-ssh -T git@github.com

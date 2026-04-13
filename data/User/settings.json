@@ -1,5 +1,6 @@
 {
     "workbench.colorTheme": "Experimental Light",
     "claudeCode.preferredLocation": "panel",
-    "jdk.telemetry.enabled": true
+    "jdk.telemetry.enabled": true,
+    "git.autofetch": true
 }

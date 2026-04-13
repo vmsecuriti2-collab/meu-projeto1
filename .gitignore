@@ -20,6 +20,10 @@ data/coder.json
 .nvm/
 meu-projeto/
 
+# Histórico local de edição e storage do VS Code (volátil)
+data/User/History/
+data/User/globalStorage/
+
 # Cache
 .cache/
 .npm/_cacache/
