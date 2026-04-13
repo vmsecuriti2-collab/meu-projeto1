@@ -1,0 +1,269 @@
+2026-04-13 14:13:14.199 [info] [main] Log level: Info
+2026-04-13 14:13:14.199 [info] [main] Validating found git in: "git"
+2026-04-13 14:13:14.199 [info] [main] Using git "2.43.0" from "git"
+2026-04-13 14:13:14.199 [info] [Model][doInitialScan] Initial repository scan started
+2026-04-13 14:13:14.199 [info] > git rev-parse --show-toplevel [14ms]
+2026-04-13 14:13:14.199 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [649ms]
+2026-04-13 14:13:14.444 [info] [Model][openRepository] Opened repository (path): /config
+2026-04-13 14:13:14.444 [info] [Model][openRepository] Opened repository (real path): /config
+2026-04-13 14:13:14.444 [info] [Model][openRepository] Opened repository (kind): repository
+2026-04-13 14:13:14.463 [info] > git config --get commit.template [8ms]
+2026-04-13 14:13:14.477 [info] > git rev-parse --show-toplevel [16ms]
+2026-04-13 14:13:14.483 [info] > git rev-parse --show-toplevel [0ms]
+2026-04-13 14:13:14.484 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [9ms]
+2026-04-13 14:13:14.484 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:13:14.513 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [10ms]
+2026-04-13 14:13:14.518 [info] > git rev-parse --show-toplevel [7ms]
+2026-04-13 14:13:14.529 [info] > git status -z -uall [37ms]
+2026-04-13 14:13:14.530 [info] > git rev-parse --show-toplevel [5ms]
+2026-04-13 14:13:14.958 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [342ms]
+2026-04-13 14:13:14.959 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:13:14.959 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2026-04-13 14:13:14.960 [info] > git rev-parse --show-toplevel [419ms]
+2026-04-13 14:13:14.970 [info] > git config --get commit.template [14ms]
+2026-04-13 14:13:14.977 [info] > git rev-parse --show-toplevel [7ms]
+2026-04-13 14:13:14.996 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [20ms]
+2026-04-13 14:13:14.996 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:13:15.007 [info] > git rev-parse --show-toplevel [11ms]
+2026-04-13 14:13:15.007 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-04-13 14:13:15.019 [info] > git rev-parse --show-toplevel [7ms]
+2026-04-13 14:13:15.034 [info] > git status -z -uall [34ms]
+2026-04-13 14:13:15.035 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [10ms]
+2026-04-13 14:13:15.577 [info] > git check-ignore -v -z --stdin [1ms]
+2026-04-13 14:13:15.854 [info] [Model][openRepository] Opened repository (path): /config/meu-projeto
+2026-04-13 14:13:15.854 [info] [Model][openRepository] Opened repository (real path): /config/meu-projeto
+2026-04-13 14:13:15.854 [info] [Model][openRepository] Opened repository (kind): repository
+2026-04-13 14:13:15.863 [info] > git config --get commit.template [4ms]
+2026-04-13 14:13:15.867 [info] [Git][getRemotes] No remotes found in the git config file
+2026-04-13 14:13:15.867 [info] > git rev-parse --show-toplevel [5ms]
+2026-04-13 14:13:15.870 [info] [Model][doInitialScan] Initial repository scan completed - repositories (2), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-04-13 14:13:15.871 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-04-13 14:13:15.882 [info] > git status -z -uall [4ms]
+2026-04-13 14:13:15.885 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-04-13 14:13:15.898 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2026-04-13 14:13:15.903 [info] > git config --get commit.template [6ms]
+2026-04-13 14:13:15.907 [info] [Git][getRemotes] No remotes found in the git config file
+2026-04-13 14:13:15.908 [info] > git config --get --local branch.master.vscode-merge-base [6ms]
+2026-04-13 14:13:15.908 [warning] [Git][config] git config failed: Failed to execute git
+2026-04-13 14:13:15.912 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [5ms]
+2026-04-13 14:13:15.922 [info] > git status -z -uall [6ms]
+2026-04-13 14:13:15.922 [info] > git reflog master --grep-reflog=branch: Created from *. [11ms]
+2026-04-13 14:13:15.923 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:13:16.757 [info] > git check-ignore -v -z --stdin [15ms]
+2026-04-13 14:13:16.768 [info] > git check-ignore -v -z --stdin [17ms]
+2026-04-13 14:13:21.539 [info] > git config --get commit.template [5ms]
+2026-04-13 14:13:21.540 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:13:21.540 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:13:21.548 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:13:21.560 [info] > git status -z -uall [17ms]
+2026-04-13 14:13:26.587 [info] > git config --get commit.template [5ms]
+2026-04-13 14:13:26.588 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:13:26.589 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:13:26.599 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:13:26.615 [info] > git status -z -uall [22ms]
+2026-04-13 14:13:31.642 [info] > git config --get commit.template [5ms]
+2026-04-13 14:13:31.643 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:13:31.643 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:13:31.657 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:13:31.665 [info] > git status -z -uall [18ms]
+2026-04-13 14:13:36.703 [info] > git config --get commit.template [7ms]
+2026-04-13 14:13:36.704 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:13:36.704 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:13:36.715 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-04-13 14:13:36.724 [info] > git status -z -uall [15ms]
+2026-04-13 14:13:41.754 [info] > git config --get commit.template [7ms]
+2026-04-13 14:13:41.755 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:13:41.755 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:13:41.768 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:13:41.781 [info] > git status -z -uall [21ms]
+2026-04-13 14:13:46.812 [info] > git config --get commit.template [5ms]
+2026-04-13 14:13:46.813 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:13:46.813 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:13:46.824 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:13:46.835 [info] > git status -z -uall [18ms]
+2026-04-13 14:15:14.591 [info] > git config --get commit.template [6ms]
+2026-04-13 14:15:14.592 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:15:14.592 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:15:14.602 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:15:14.618 [info] > git status -z -uall [22ms]
+2026-04-13 14:17:09.498 [info] > git config --get commit.template [7ms]
+2026-04-13 14:17:09.499 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:17:09.499 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:17:09.513 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:17:09.521 [info] > git status -z -uall [18ms]
+2026-04-13 14:17:14.556 [info] > git config --get commit.template [9ms]
+2026-04-13 14:17:14.557 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:17:14.557 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:17:14.566 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-04-13 14:17:14.578 [info] > git status -z -uall [17ms]
+2026-04-13 14:17:19.617 [info] > git config --get commit.template [7ms]
+2026-04-13 14:17:19.618 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:17:19.618 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:17:19.634 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:17:19.643 [info] > git status -z -uall [19ms]
+2026-04-13 14:17:24.681 [info] > git config --get commit.template [8ms]
+2026-04-13 14:17:24.682 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:17:24.682 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:17:24.692 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-04-13 14:17:24.706 [info] > git status -z -uall [19ms]
+2026-04-13 14:17:29.742 [info] > git config --get commit.template [5ms]
+2026-04-13 14:17:29.742 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-13 14:17:29.743 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:17:29.753 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-04-13 14:17:29.763 [info] > git status -z -uall [17ms]
+2026-04-13 14:17:34.792 [info] > git config --get commit.template [5ms]
+2026-04-13 14:17:34.793 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:17:34.794 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:17:34.806 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:17:34.817 [info] > git status -z -uall [19ms]
+2026-04-13 14:17:39.918 [info] > git config --get commit.template [7ms]
+2026-04-13 14:17:39.919 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:17:39.919 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:17:39.933 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-04-13 14:17:39.944 [info] > git status -z -uall [21ms]
+2026-04-13 14:18:01.314 [info] > git config --get commit.template [6ms]
+2026-04-13 14:18:01.316 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-04-13 14:18:01.316 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:18:01.337 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-04-13 14:18:01.358 [info] > git status -z -uall [34ms]
+2026-04-13 14:18:06.421 [info] > git config --get commit.template [9ms]
+2026-04-13 14:18:06.422 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:18:06.422 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:18:06.439 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-04-13 14:18:06.452 [info] > git status -z -uall [25ms]
+2026-04-13 14:18:11.495 [info] > git config --get commit.template [7ms]
+2026-04-13 14:18:11.496 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:18:11.496 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:18:11.509 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:18:11.520 [info] > git status -z -uall [19ms]
+2026-04-13 14:18:16.550 [info] > git config --get commit.template [2ms]
+2026-04-13 14:18:16.560 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:18:16.561 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:18:16.587 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-04-13 14:18:16.597 [info] > git status -z -uall [23ms]
+2026-04-13 14:18:21.639 [info] > git config --get commit.template [5ms]
+2026-04-13 14:18:21.640 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-13 14:18:21.640 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:18:21.653 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:18:21.664 [info] > git status -z -uall [18ms]
+2026-04-13 14:18:26.696 [info] > git config --get commit.template [7ms]
+2026-04-13 14:18:26.697 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:18:26.697 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:18:26.707 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2026-04-13 14:18:26.722 [info] > git status -z -uall [19ms]
+2026-04-13 14:18:31.761 [info] > git config --get commit.template [6ms]
+2026-04-13 14:18:31.763 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-04-13 14:18:31.763 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:18:31.781 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:18:31.788 [info] > git status -z -uall [17ms]
+2026-04-13 14:18:36.821 [info] > git config --get commit.template [6ms]
+2026-04-13 14:18:36.822 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:18:36.822 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:18:36.833 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-04-13 14:18:36.845 [info] > git status -z -uall [19ms]
+2026-04-13 14:18:41.877 [info] > git config --get commit.template [7ms]
+2026-04-13 14:18:41.877 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-13 14:18:41.878 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:18:41.890 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:18:41.901 [info] > git status -z -uall [18ms]
+2026-04-13 14:18:46.941 [info] > git config --get commit.template [7ms]
+2026-04-13 14:18:46.943 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:18:46.943 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:18:46.954 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-04-13 14:18:46.968 [info] > git status -z -uall [21ms]
+2026-04-13 14:28:00.031 [info] > git config --get commit.template [6ms]
+2026-04-13 14:28:00.032 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:28:00.032 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:00.042 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2026-04-13 14:28:00.057 [info] > git status -z -uall [21ms]
+2026-04-13 14:28:05.100 [info] > git config --get commit.template [5ms]
+2026-04-13 14:28:05.101 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:28:05.102 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:05.111 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2026-04-13 14:28:05.125 [info] > git status -z -uall [20ms]
+2026-04-13 14:28:10.153 [info] > git config --get commit.template [5ms]
+2026-04-13 14:28:10.153 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-13 14:28:10.153 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:10.163 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:28:10.173 [info] > git status -z -uall [16ms]
+2026-04-13 14:28:15.207 [info] > git config --get commit.template [6ms]
+2026-04-13 14:28:15.208 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:28:15.208 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:15.219 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2026-04-13 14:28:15.230 [info] > git status -z -uall [18ms]
+2026-04-13 14:28:20.266 [info] > git config --get commit.template [5ms]
+2026-04-13 14:28:20.267 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:28:20.267 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:20.279 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:28:20.288 [info] > git status -z -uall [17ms]
+2026-04-13 14:28:25.332 [info] > git config --get commit.template [9ms]
+2026-04-13 14:28:25.332 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-13 14:28:25.332 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:25.346 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2026-04-13 14:28:25.360 [info] > git status -z -uall [21ms]
+2026-04-13 14:28:30.397 [info] > git config --get commit.template [7ms]
+2026-04-13 14:28:30.398 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-13 14:28:30.398 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:30.409 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2026-04-13 14:28:30.421 [info] > git status -z -uall [18ms]
+2026-04-13 14:28:35.457 [info] > git config --get commit.template [6ms]
+2026-04-13 14:28:35.458 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:28:35.458 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:35.471 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:28:35.482 [info] > git status -z -uall [20ms]
+2026-04-13 14:28:40.508 [info] > git config --get commit.template [5ms]
+2026-04-13 14:28:40.509 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-13 14:28:40.509 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:40.519 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-04-13 14:28:40.534 [info] > git status -z -uall [21ms]
+2026-04-13 14:28:45.567 [info] > git config --get commit.template [5ms]
+2026-04-13 14:28:45.568 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-13 14:28:45.568 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:45.580 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2026-04-13 14:28:45.591 [info] > git status -z -uall [18ms]
+2026-04-13 14:28:45.954 [info] > git check-ignore -v -z --stdin [3ms]
+2026-04-13 14:28:50.622 [info] > git config --get commit.template [6ms]
+2026-04-13 14:28:50.624 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:28:50.624 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:50.637 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-04-13 14:28:50.646 [info] > git status -z -uall [17ms]
+2026-04-13 14:28:55.682 [info] > git config --get commit.template [6ms]
+2026-04-13 14:28:55.683 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:28:55.683 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:28:55.694 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:28:55.705 [info] > git status -z -uall [18ms]
+2026-04-13 14:29:03.956 [info] > git config --get commit.template [6ms]
+2026-04-13 14:29:03.956 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-13 14:29:03.956 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:29:03.971 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-04-13 14:29:03.982 [info] > git status -z -uall [21ms]
+2026-04-13 14:29:09.017 [info] > git config --get commit.template [5ms]
+2026-04-13 14:29:09.018 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:29:09.018 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:29:09.028 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-04-13 14:29:09.041 [info] > git status -z -uall [19ms]
+2026-04-13 14:29:14.073 [info] > git config --get commit.template [5ms]
+2026-04-13 14:29:14.075 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-04-13 14:29:14.075 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:29:14.087 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:29:14.098 [info] > git status -z -uall [19ms]
+2026-04-13 14:29:19.140 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-13 14:29:19.141 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:29:19.141 [info] > git config --get commit.template [14ms]
+2026-04-13 14:29:19.157 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-04-13 14:29:19.169 [info] > git status -z -uall [21ms]
+2026-04-13 14:29:24.226 [info] > git config --get commit.template [3ms]
+2026-04-13 14:29:24.246 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-04-13 14:29:24.246 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:29:24.270 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-04-13 14:29:24.344 [info] > git status -z -uall [88ms]
+2026-04-13 14:29:29.381 [info] > git config --get commit.template [6ms]
+2026-04-13 14:29:29.382 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-04-13 14:29:29.382 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:29:29.393 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2026-04-13 14:29:29.404 [info] > git status -z -uall [18ms]
+2026-04-13 14:29:34.470 [info] > git config --get commit.template [8ms]
+2026-04-13 14:29:34.472 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-04-13 14:29:34.472 [warning] [Git][getBranch] No such branch: main
+2026-04-13 14:29:34.482 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2026-04-13 14:29:34.497 [info] > git status -z -uall [21ms]

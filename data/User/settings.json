@@ -1,3 +1,5 @@
 {
-    "workbench.colorTheme": "Experimental Light"
+    "workbench.colorTheme": "Experimental Light",
+    "claudeCode.preferredLocation": "panel",
+    "jdk.telemetry.enabled": true
 }

@@ -1,3 +1,206 @@
 2026-04-13 01:05:38.123 [info] AuthManager initialized
 2026-04-13 01:05:38.123 [info] Claude code extension is now active?
 2026-04-13 01:05:38.123 [info] MCP Server running on port 48919 (localhost only)
+2026-04-13 01:50:44.931 [info] Getting authentication status
+2026-04-13 01:50:44.931 [info] No authentication found
+2026-04-13 01:50:44.931 [info] AuthManager initialized
+2026-04-13 01:50:46.915 [info] Received message from webview: {"type":"request","requestId":"h36u9i9a30f","request":{"type":"init"}}
+2026-04-13 01:50:46.921 [info] Getting authentication status
+2026-04-13 01:50:46.921 [info] No authentication found
+2026-04-13 01:50:46.925 [info] Getting authentication status
+2026-04-13 01:50:46.925 [info] No authentication found
+2026-04-13 01:50:47.037 [info] Received message from webview: {"type":"request","requestId":"z1t3ixmzfy","request":{"type":"get_claude_state"}}
+2026-04-13 01:50:47.037 [info] Received message from webview: {"type":"request","requestId":"bzb3ocoghsp","request":{"type":"get_current_selection"}}
+2026-04-13 01:50:47.037 [info] Received message from webview: {"type":"request","requestId":"sxy3j34339","request":{"type":"get_asset_uris"}}
+2026-04-13 01:50:47.037 [info] Received message from webview: {"type":"request","requestId":"0wydkyedw9y","request":{"type":"list_sessions_request"}}
+2026-04-13 01:50:47.037 [info] Received message from webview: {"type":"launch_claude","channelId":"oev05j3dz3","cwd":"/config","permissionMode":"default","thinkingLevel":"default_on"}
+2026-04-13 01:50:47.088 [info] Launching Claude on channel: oev05j3dz3
+2026-04-13 01:50:47.088 [info] resolveShellPath: /bin/bash -> 9 entries
+2026-04-13 01:50:47.097 [info] Spawning Claude with SDK query function - cwd: /config, permission mode: default, version: 2.1.101, /config/extensions/anthropic.claude-code-2.1.101-linux-x64/resources/native-binary/claude, resume: undefined
+2026-04-13 01:50:47.936 [info] From claude: 2026-04-13T01:50:47.935Z [DEBUG] MDM settings load completed in 2ms
+
+2026-04-13 01:50:47.939 [info] From claude: 2026-04-13T01:50:47.939Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /config/.claude/settings.json
+
+2026-04-13 01:50:47.941 [info] From claude: 2026-04-13T01:50:47.941Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /config/.claude/settings.local.json
+
+2026-04-13 01:50:47.941 [info] From claude: 2026-04-13T01:50:47.941Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /etc/claude-code/managed-settings.json
+
+2026-04-13 01:50:47.944 [info] From claude: 2026-04-13T01:50:47.942Z [DEBUG] CA certs: Config fallback - globalEnv keys: , settingsEnv keys: none
+
+2026-04-13 01:50:47.949 [info] From claude: 2026-04-13T01:50:47.948Z [ERROR] Failed to save config with lock: Error: ENOENT: no such file or directory, lstat '/config/.claude.json'
+
+2026-04-13 01:50:47.951 [info] From claude: 2026-04-13T01:50:47.951Z [DEBUG] Setting permissions for new file: 600
+2026-04-13T01:50:47.951Z [DEBUG] Writing to temp file: /config/.claude.json.tmp.526136.1776045047950
+
+2026-04-13 01:50:47.953 [info] From claude: 2026-04-13T01:50:47.953Z [DEBUG] Temp file written successfully, size: 50 bytes
+2026-04-13T01:50:47.953Z [DEBUG] Renaming /config/.claude.json.tmp.526136.1776045047950 to /config/.claude.json
+
+2026-04-13 01:50:47.955 [info] From claude: 2026-04-13T01:50:47.953Z [DEBUG] File /config/.claude.json written atomically
+2026-04-13T01:50:47.953Z [DEBUG] [init] configureGlobalMTLS starting
+2026-04-13T01:50:47.953Z [DEBUG] [init] configureGlobalMTLS complete
+2026-04-13T01:50:47.953Z [DEBUG] [init] configureGlobalAgents starting
+2026-04-13T01:50:47.954Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+
+2026-04-13 01:50:47.958 [info] From claude: 2026-04-13T01:50:47.958Z [DEBUG] CA certs: Loaded 145 bundled root certificates
+
+2026-04-13 01:50:47.967 [info] From claude: 2026-04-13T01:50:47.966Z [DEBUG] CA certs: system store returned empty
+
+2026-04-13 01:50:47.968 [info] From claude: 2026-04-13T01:50:47.967Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-04-13T01:50:47.967Z [DEBUG] [init] configureGlobalAgents complete
+
+2026-04-13 01:50:47.973 [info] From claude: 2026-04-13T01:50:47.971Z [DEBUG] Error log sink initialized
+
+2026-04-13 01:50:47.975 [info] From claude: 2026-04-13T01:50:47.975Z [DEBUG] Preserving file permissions: 100600
+2026-04-13T01:50:47.975Z [DEBUG] Writing to temp file: /config/.claude.json.tmp.526136.1776045047975
+
+2026-04-13 01:50:47.976 [info] From claude: 2026-04-13T01:50:47.976Z [DEBUG] Temp file written successfully, size: 86 bytes
+
+2026-04-13 01:50:47.977 [info] From claude: 2026-04-13T01:50:47.976Z [DEBUG] Applied original permissions to temp file
+2026-04-13T01:50:47.976Z [DEBUG] Renaming /config/.claude.json.tmp.526136.1776045047975 to /config/.claude.json
+2026-04-13T01:50:47.976Z [DEBUG] File /config/.claude.json written atomically
+
+2026-04-13 01:50:47.980 [info] From claude: 2026-04-13T01:50:47.980Z [DEBUG] Preserving file permissions: 100600
+
+2026-04-13 01:50:47.981 [info] From claude: 2026-04-13T01:50:47.981Z [DEBUG] Writing to temp file: /config/.claude.json.tmp.526136.1776045047980
+
+2026-04-13 01:50:47.982 [info] From claude: 2026-04-13T01:50:47.982Z [DEBUG] Temp file written successfully, size: 125 bytes
+
+2026-04-13 01:50:47.982 [info] From claude: 2026-04-13T01:50:47.982Z [DEBUG] Applied original permissions to temp file
+2026-04-13T01:50:47.982Z [DEBUG] Renaming /config/.claude.json.tmp.526136.1776045047980 to /config/.claude.json
+
+2026-04-13 01:50:47.982 [info] From claude: 2026-04-13T01:50:47.982Z [DEBUG] File /config/.claude.json written atomically
+
+2026-04-13 01:50:47.983 [info] From claude: 2026-04-13T01:50:47.983Z [DEBUG] Preserving file permissions: 100600
+2026-04-13T01:50:47.983Z [DEBUG] Writing to temp file: /config/.claude.json.tmp.526136.1776045047983
+
+2026-04-13 01:50:47.986 [info] From claude: 2026-04-13T01:50:47.986Z [DEBUG] Temp file written successfully, size: 151 bytes
+
+2026-04-13 01:50:47.986 [info] From claude: 2026-04-13T01:50:47.986Z [DEBUG] Applied original permissions to temp file
+2026-04-13T01:50:47.986Z [DEBUG] Renaming /config/.claude.json.tmp.526136.1776045047983 to /config/.claude.json
+
+2026-04-13 01:50:47.986 [info] From claude: 2026-04-13T01:50:47.986Z [DEBUG] File /config/.claude.json written atomically
+
+2026-04-13 01:50:47.993 [info] From claude: 2026-04-13T01:50:47.993Z [DEBUG] Preserving file permissions: 100600
+2026-04-13T01:50:47.993Z [DEBUG] Writing to temp file: /config/.claude.json.tmp.526136.1776045047993
+
+2026-04-13 01:50:47.995 [info] From claude: 2026-04-13T01:50:47.994Z [DEBUG] Temp file written successfully, size: 231 bytes
+
+2026-04-13 01:50:47.995 [info] From claude: 2026-04-13T01:50:47.995Z [DEBUG] Applied original permissions to temp file
+2026-04-13T01:50:47.995Z [DEBUG] Renaming /config/.claude.json.tmp.526136.1776045047993 to /config/.claude.json
+2026-04-13T01:50:47.995Z [DEBUG] File /config/.claude.json written atomically
+
+2026-04-13 01:50:47.998 [info] From claude: 2026-04-13T01:50:47.998Z [DEBUG] [claudeai-mcp] No access token
+
+2026-04-13 01:50:47.999 [info] From claude: 2026-04-13T01:50:47.998Z [DEBUG] [STARTUP] Loading MCP configs...
+
+2026-04-13 01:50:48.013 [info] From claude: 2026-04-13T01:50:48.013Z [DEBUG] [STARTUP] Running setup()...
+
+2026-04-13 01:50:48.018 [info] From claude: 2026-04-13T01:50:48.017Z [DEBUG] Loading skills from: managed=/etc/claude-code/.claude/skills, user=/config/.claude/skills, project=[]
+
+2026-04-13 01:50:48.020 [info] From claude: 2026-04-13T01:50:48.020Z [DEBUG] Error log sink initialized
+
+2026-04-13 01:50:48.036 [info] From claude: 2026-04-13T01:50:48.035Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-04-13T01:50:48.035Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-04-13T01:50:48.035Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-04-13T01:50:48.035Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-04-13T01:50:48.035Z [DEBUG] Total plugin skills loaded: 0
+2026-04-13T01:50:48.035Z [DEBUG] Total plugin commands loaded: 0
+2026-04-13T01:50:48.036Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/commands: ENOENT: no such file or directory, statx '/etc/claude-code/.claude/commands'
+2026-04-13T01:50:48.036Z [DEBUG] Failed to stat directory /config/.claude/commands: ENOENT: no such file or directory, statx '/config/.claude/commands'
+
+2026-04-13 01:50:48.037 [info] From claude: 2026-04-13T01:50:48.037Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+
+2026-04-13 01:50:48.037 [info] From claude: 2026-04-13T01:50:48.037Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 9 bundled skills, 0 builtin plugin skills
+
+2026-04-13 01:50:48.038 [info] From claude: 2026-04-13T01:50:48.038Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/agents: ENOENT: no such file or directory, statx '/etc/claude-code/.claude/agents'
+
+2026-04-13 01:50:48.040 [info] From claude: 2026-04-13T01:50:48.039Z [DEBUG] [STARTUP] setup() completed in 26ms
+2026-04-13T01:50:48.039Z [DEBUG] Cleared CA certificates cache
+2026-04-13T01:50:48.039Z [DEBUG] Cleared mTLS configuration cache
+2026-04-13T01:50:48.039Z [DEBUG] Cleared proxy agent cache
+2026-04-13T01:50:48.039Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-04-13T01:50:48.039Z [DEBUG] CA certs: Loaded 145 bundled root certificates
+2026-04-13T01:50:48.039Z [DEBUG] CA certs: system store returned empty
+2026-04-13T01:50:48.039Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-04-13T01:50:48.040Z [DEBUG] [STARTUP] Loading commands and agents...
+
+2026-04-13 01:50:48.040 [info] From claude: 2026-04-13T01:50:48.040Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+
+2026-04-13 01:50:48.053 [info] From claude: 2026-04-13T01:50:48.052Z [DEBUG] Failed to stat directory /config/.claude/agents: ENOENT: no such file or directory, statx '/config/.claude/agents'
+
+2026-04-13 01:50:48.054 [info] From claude: 2026-04-13T01:50:48.053Z [DEBUG] Total plugin agents loaded: 0
+2026-04-13T01:50:48.053Z [DEBUG] [STARTUP] Commands and agents loaded in 13ms
+2026-04-13T01:50:48.053Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-04-13T01:50:48.054Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-04-13T01:50:48.054Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-04-13T01:50:48.054Z [DEBUG] Starting background startup prefetches
+2026-04-13T01:50:48.054Z [DEBUG] [Bootstrap] Skipped: no usable OAuth or API key
+
+2026-04-13 01:50:48.054 [info] From claude: 2026-04-13T01:50:48.054Z [DEBUG] [STARTUP] MCP configs resolved in 38ms (awaited at +56ms)
+
+2026-04-13 01:50:48.056 [info] From claude: 2026-04-13T01:50:48.056Z [DEBUG] Total LSP servers loaded: 0
+2026-04-13T01:50:48.056Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-04-13T01:50:48.056Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-04-13T01:50:48.056Z [DEBUG] LSP manager initialized with 0 servers
+
+2026-04-13 01:50:48.056 [info] From claude: 2026-04-13T01:50:48.056Z [DEBUG] Cleared CA certificates cache
+2026-04-13T01:50:48.056Z [DEBUG] Cleared mTLS configuration cache
+2026-04-13T01:50:48.056Z [DEBUG] Cleared proxy agent cache
+2026-04-13T01:50:48.056Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-04-13T01:50:48.056Z [DEBUG] CA certs: Loaded 145 bundled root certificates
+2026-04-13T01:50:48.056Z [DEBUG] CA certs: system store returned empty
+
+2026-04-13 01:50:48.057 [info] From claude: 2026-04-13T01:50:48.056Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-04-13T01:50:48.057Z [DEBUG] LSP server manager initialized successfully
+2026-04-13T01:50:48.057Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+
+2026-04-13 01:50:48.060 [info] From claude: 2026-04-13T01:50:48.060Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+
+2026-04-13 01:50:48.061 [info] From claude: 2026-04-13T01:50:48.061Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-04-13T01:50:48.061Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+
+2026-04-13 01:50:48.063 [info] From claude: 2026-04-13T01:50:48.063Z [DEBUG] [auto-mode] hasAutoModeOptIn=false skipAutoPermissionPrompt: user=undefined local=undefined flag=undefined policy=undefined
+2026-04-13T01:50:48.063Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=opt-in disabledBySettings=false model=claude-sonnet-4-6 modelSupported=true disableFastModeBreakerFires=false carouselAvailable=false canEnterAuto=true
+
+2026-04-13 01:50:48.064 [info] From claude: 2026-04-13T01:50:48.063Z [DEBUG] [auto-mode] verifyAutoModeGateAccess setAvailable: true -> false
+
+2026-04-13 01:50:48.090 [info] From claude: 2026-04-13T01:50:48.089Z [DEBUG] [ScheduledTasks] scheduler start() — enabled=false, hasTasks=false
+
+2026-04-13 01:50:48.094 [info] From claude: 2026-04-13T01:50:48.092Z [DEBUG] installPluginsForHeadless: starting
+2026-04-13T01:50:48.093Z [DEBUG] installPluginsForHeadless: no marketplaces declared
+
+2026-04-13 01:50:48.128 [info] From claude: 2026-04-13T01:50:48.128Z [DEBUG] Git remote URL: null
+2026-04-13T01:50:48.128Z [DEBUG] No git remote URL found
+
+2026-04-13 01:50:48.153 [info] From claude: 2026-04-13T01:50:48.153Z [DEBUG] Ripgrep first use test: PASSED (mode=embedded, path=/config/extensions/anthropic.claude-code-2.1.101-linux-x64/resources/native-binary/claude)
+
+2026-04-13 01:50:48.156 [info] From claude: 2026-04-13T01:50:48.155Z [DEBUG] "rg error (signal=undefined, code=2, stderr: rg: /config/.claude/plugins/cache: IO error for operation on /config/.claude/plugins/cache: No such file or directory (os error 2)\n), 0 results"
+2026-04-13T01:50:48.155Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/output-styles: ENOENT: no such file or directory, statx '/etc/claude-code/.claude/output-styles'
+2026-04-13T01:50:48.155Z [DEBUG] Failed to stat directory /config/.claude/output-styles: ENOENT: no such file or directory, statx '/config/.claude/output-styles'
+2026-04-13T01:50:48.155Z [DEBUG] Total plugin output styles loaded: 0
+2026-04-13T01:50:48.156Z [DEBUG] Fast mode unavailable: Fast mode has been disabled by your organization
+
+2026-04-13 01:50:48.165 [info] Getting authentication status
+2026-04-13 01:50:48.165 [info] No authentication found
+2026-04-13 01:50:48.165 [info] Getting authentication status
+2026-04-13 01:50:48.165 [info] No authentication found
+2026-04-13 01:50:48.165 [info] Getting authentication status
+2026-04-13 01:50:48.165 [info] No authentication found
+2026-04-13 01:50:48.165 [info] Getting authentication status
+2026-04-13 01:50:48.165 [info] No authentication found
+2026-04-13 01:50:48.165 [info] From claude: 2026-04-13T01:50:48.165Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /config/.claude/settings.json
+2026-04-13T01:50:48.165Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /config/.claude/settings.local.json
+2026-04-13T01:50:48.165Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /etc/claude-code/managed-settings.json
+
+2026-04-13 01:50:48.166 [info] Getting authentication status
+2026-04-13 01:50:48.166 [info] No authentication found
+2026-04-13 01:50:48.166 [info] Getting authentication status
+2026-04-13 01:50:48.166 [info] No authentication found
+2026-04-13 01:50:48.939 [info] From claude: 2026-04-13T01:50:48.938Z [DEBUG] [mcp-registry] Loaded 195 official MCP URLs (legacy)
+
+2026-04-13 01:55:48.065 [info] From claude: 2026-04-13T01:55:48.064Z [DEBUG] Failed to check metrics opt-out status: Auth error: No API key available
+
+2026-04-13 01:55:48.065 [info] From claude: 2026-04-13T01:55:48.065Z [ERROR] "Error: Error: Auth error: No API key available\n    at by9 (/$bunfs/root/src/entrypoints/cli.js:2776:34176)\n    at Mo (/$bunfs/root/src/entrypoints/cli.js:417:3607)\n    at xy9 (/$bunfs/root/src/entrypoints/cli.js:2776:34484)\n    at <anonymous> (/$bunfs/root/src/entrypoints/cli.js:129:17646)\n    at eUK (/$bunfs/root/src/entrypoints/cli.js:2776:34775)\n    at $gK (/$bunfs/root/src/entrypoints/cli.js:2776:35189)\n    at doExport (/$bunfs/root/src/entrypoints/cli.js:2776:35912)\n    at export (/$bunfs/root/src/entrypoints/cli.js:2776:35620)\n    at <anonymous> (/$bunfs/root/src/entrypoints/cli.js:417:109619)\n    at <anonymous> (/$bunfs/root/src/entrypoints/cli.js:417:109559)"
+
+2026-04-13 01:55:48.065 [info] From claude: 2026-04-13T01:55:48.065Z [DEBUG] Metrics export disabled by organization setting
+

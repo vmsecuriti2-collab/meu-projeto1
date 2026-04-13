@@ -1,0 +1,20 @@
+{"debug":"Starting connection with timeout of 30000ms","timestamp":"2026-04-13T17:24:00.107Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Successfully connected (transport: ws-ide) in 90ms","timestamp":"2026-04-13T17:24:00.189Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Connection established with capabilities: {\"hasTools\":true,\"hasPrompts\":false,\"hasResources\":false,\"hasResourceSubscribe\":false,\"serverVersion\":{\"name\":\"Claude Code code-server MCP\",\"version\":\"2.1.101\"}}","timestamp":"2026-04-13T17:24:00.189Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Channel notifications skipped: server did not declare claude/channel capability","timestamp":"2026-04-13T17:24:00.316Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Calling MCP tool: closeAllDiffTabs","timestamp":"2026-04-13T17:26:32.978Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Tool 'closeAllDiffTabs' completed successfully in 47ms","timestamp":"2026-04-13T17:26:33.025Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-04-13T17:26:35.364Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 20ms","timestamp":"2026-04-13T17:26:35.384Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-04-13T17:26:38.275Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 12ms","timestamp":"2026-04-13T17:26:38.287Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-04-13T17:26:40.423Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 8ms","timestamp":"2026-04-13T17:26:40.431Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-04-13T17:26:45.483Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 11ms","timestamp":"2026-04-13T17:26:45.494Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-04-13T17:27:08.918Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 8ms","timestamp":"2026-04-13T17:27:08.926Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-04-13T17:27:12.678Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 10ms","timestamp":"2026-04-13T17:27:12.688Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-04-13T17:27:19.867Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 7ms","timestamp":"2026-04-13T17:27:19.874Z","sessionId":"0041cdc6-ec8f-4789-8175-c667b49a7dee","cwd":"/config"}

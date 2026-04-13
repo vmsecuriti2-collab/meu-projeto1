@@ -104,3 +104,167 @@
 2026-04-13 01:05:35.773 [info] [172.19.0.1][13aa2750][ExtensionHostConnection] <516113> Launched Extension Host Process.
 2026-04-13 01:05:36.070 [info] [172.19.0.1][13aa2750][ExtensionHostConnection] <516113> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
 
+2026-04-13 02:05:10.572 [info] [172.19.0.1][d6e58441][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-04-13 02:05:10.751 [info] [172.19.0.1][13aa2750][ExtensionHostConnection] <516113> Extension Host Process exited with code: 0, signal: null.
+2026-04-13 02:05:13.625 [info] [172.19.0.1][29e85338][ManagementConnection] New connection established.
+2026-04-13 02:05:15.424 [info] [172.19.0.1][ca208a91][ExtensionHostConnection] New connection established.
+2026-04-13 02:05:15.437 [info] [172.19.0.1][ca208a91][ExtensionHostConnection] <529413> Launched Extension Host Process.
+2026-04-13 02:05:15.726 [info] [172.19.0.1][ca208a91][ExtensionHostConnection] <529413> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-04-13 02:10:30.033 [info] [172.19.0.1][29e85338][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-04-13 02:10:30.140 [info] [172.19.0.1][ca208a91][ExtensionHostConnection] <529413> Extension Host Process exited with code: 0, signal: null.
+2026-04-13 02:10:49.300 [info] [172.19.0.1][88338a87][ManagementConnection] New connection established.
+2026-04-13 02:10:51.274 [info] [172.19.0.1][3d605000][ExtensionHostConnection] New connection established.
+2026-04-13 02:10:51.286 [info] [172.19.0.1][3d605000][ExtensionHostConnection] <531004> Launched Extension Host Process.
+2026-04-13 02:10:51.558 [info] [172.19.0.1][3d605000][ExtensionHostConnection] <531004> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-04-13 02:55:48.817 [info] [172.19.0.1][88338a87][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-04-13 05:55:39.990 [info] [172.19.0.1][3d605000][ExtensionHostConnection] <531004> Extension Host Process exited with code: 0, signal: null.
+2026-04-13 05:55:54.806 [info] [172.19.0.1][88338a87][ManagementConnection] The reconnection grace time of 3h has expired, so the connection will be disposed.
+2026-04-13 10:32:31.779 [info] [172.19.0.1][1dead698][ManagementConnection] New connection established.
+2026-04-13 10:32:36.688 [info] [172.19.0.1][9cf7f2d1][ExtensionHostConnection] New connection established.
+2026-04-13 10:32:36.732 [info] [172.19.0.1][9cf7f2d1][ExtensionHostConnection] <572040> Launched Extension Host Process.
+2026-04-13 10:32:37.212 [info] [172.19.0.1][9cf7f2d1][ExtensionHostConnection] <572040> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-04-13 10:44:27.173 [info] [172.19.0.1][1dead698][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-04-13 10:44:27.320 [info] [172.19.0.1][9cf7f2d1][ExtensionHostConnection] <572040> Extension Host Process exited with code: 0, signal: null.
+2026-04-13 10:45:02.240 [info] [172.19.0.1][56043139][ManagementConnection] New connection established.
+2026-04-13 10:45:04.407 [info] [172.19.0.1][2e820106][ExtensionHostConnection] New connection established.
+2026-04-13 10:45:04.422 [info] [172.19.0.1][2e820106][ExtensionHostConnection] <575633> Launched Extension Host Process.
+2026-04-13 10:45:04.711 [info] [172.19.0.1][2e820106][ExtensionHostConnection] <575633> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-04-13 10:53:56.670 [info] Getting Manifest... disjukr.json-type-checker
+2026-04-13 10:53:57.499 [info] Installing extension: disjukr.json-type-checker {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/config/extensions/extensions.json","external":"file:///config/extensions/extensions.json","path":"/config/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.112.0","date":"2026-03-17T18:09:23Z"}}
+2026-04-13 10:53:58.294 [info] Extracted extension to file:///config/extensions/disjukr.json-type-checker-0.1.3-universal: disjukr.json-type-checker
+2026-04-13 10:53:58.299 [info] Renamed to /config/extensions/disjukr.json-type-checker-0.1.3-universal
+2026-04-13 10:53:58.308 [info] Extension installed successfully: disjukr.json-type-checker file:///config/extensions/extensions.json
+2026-04-13 11:06:05.117 [info] Getting Manifest... oracle.oracle-java
+2026-04-13 11:06:05.891 [info] Installing extension: oracle.oracle-java {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"isApplicationScoped":false,"profileLocation":{"$mid":1,"fsPath":"/config/extensions/extensions.json","external":"file:///config/extensions/extensions.json","path":"/config/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.112.0","date":"2026-03-17T18:09:23Z"}}
+2026-04-13 11:07:22.470 [info] Extracted extension to file:///config/extensions/oracle.oracle-java-25.0.1-universal: oracle.oracle-java
+2026-04-13 11:07:22.626 [info] Renamed to /config/extensions/oracle.oracle-java-25.0.1-universal
+2026-04-13 11:07:22.641 [info] Extension installed successfully: oracle.oracle-java file:///config/extensions/extensions.json
+2026-04-13 12:49:33.438 [info] [172.19.0.1][56043139][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-04-13 13:47:14.069 [info] [172.19.0.1][56043139][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-04-13 13:47:14.071 [info] [172.19.0.1][85c0c0f3][ManagementConnection] New connection established.
+2026-04-13 13:47:15.768 [info] [172.19.0.1][a77adeaa][ExtensionHostConnection] New connection established.
+2026-04-13 13:47:15.858 [info] [172.19.0.1][a77adeaa][ExtensionHostConnection] <617003> Launched Extension Host Process.
+2026-04-13 13:47:16.249 [info] [172.19.0.1][a77adeaa][ExtensionHostConnection] <617003> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-04-13 13:52:14.251 [info] [172.19.0.1][56043139][ManagementConnection] The reconnection short grace time of 5m has expired, so the connection will be disposed.
+2026-04-13 13:52:19.676 [info] [172.19.0.1][2e820106][ExtensionHostConnection] <575633> Extension Host Process exited with code: 0, signal: null.
+2026-04-13 14:13:06.927 [info] [172.19.0.1][85c0c0f3][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-04-13 14:13:09.783 [info] [172.19.0.1][31a5efb5][ManagementConnection] New connection established.
+2026-04-13 14:13:11.451 [info] [172.19.0.1][f994314c][ExtensionHostConnection] New connection established.
+2026-04-13 14:13:11.463 [info] [172.19.0.1][f994314c][ExtensionHostConnection] <623174> Launched Extension Host Process.
+2026-04-13 14:13:11.762 [info] [172.19.0.1][f994314c][ExtensionHostConnection] <623174> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-04-13 14:13:12.149 [info] [172.19.0.1][a77adeaa][ExtensionHostConnection] <617003> Extension Host Process exited with code: 0, signal: null.
+2026-04-13 14:38:36.892 [info] [172.19.0.1][31a5efb5][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-04-13 16:34:11.344 [info] [172.19.0.1][31a5efb5][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-04-13 16:34:11.347 [info] [172.19.0.1][c21e26c1][ManagementConnection] New connection established.
+2026-04-13 16:34:13.635 [info] [172.19.0.1][84be9613][ExtensionHostConnection] New connection established.
+2026-04-13 16:34:13.728 [info] [172.19.0.1][84be9613][ExtensionHostConnection] <649139> Launched Extension Host Process.
+2026-04-13 16:34:14.319 [info] [172.19.0.1][84be9613][ExtensionHostConnection] <649139> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-04-13 16:39:11.665 [info] [172.19.0.1][31a5efb5][ManagementConnection] The reconnection short grace time of 5m has expired, so the connection will be disposed.
+2026-04-13 16:39:16.987 [info] [172.19.0.1][f994314c][ExtensionHostConnection] <623174> Extension Host Process exited with code: 0, signal: null.
+2026-04-13 16:41:12.173 [info] [172.19.0.1][c21e26c1][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-04-13 16:41:17.438 [info] [172.19.0.1][84be9613][ExtensionHostConnection] <649139> Extension Host Process exited with code: 0, signal: null.
+2026-04-13 16:42:42.351 [info] [172.19.0.1][82f85b9f][ManagementConnection] New connection established.
+2026-04-13 16:42:43.970 [info] [172.19.0.1][cd46c4ca][ExtensionHostConnection] New connection established.
+2026-04-13 16:42:43.980 [info] [172.19.0.1][cd46c4ca][ExtensionHostConnection] <651241> Launched Extension Host Process.
+2026-04-13 16:42:44.283 [info] [172.19.0.1][cd46c4ca][ExtensionHostConnection] <651241> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-04-13 16:50:38.085 [info] [172.19.0.1][f5483329][ManagementConnection] New connection established.
+2026-04-13 16:50:41.381 [info] [172.19.0.1][4fc70580][ExtensionHostConnection] New connection established.
+2026-04-13 16:50:41.397 [info] [172.19.0.1][4fc70580][ExtensionHostConnection] <653508> Launched Extension Host Process.
+2026-04-13 16:50:41.708 [info] [172.19.0.1][4fc70580][ExtensionHostConnection] <653508> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
+2026-04-13 16:50:45.306 [warning] RequestStore#acceptReply was called without receiving a matching request 463
+2026-04-13 16:50:45.306 [warning] RequestStore#acceptReply was called without receiving a matching request 464
+2026-04-13 16:50:45.306 [warning] RequestStore#acceptReply was called without receiving a matching request 465
+2026-04-13 16:50:45.306 [warning] RequestStore#acceptReply was called without receiving a matching request 466
+2026-04-13 16:50:45.306 [warning] RequestStore#acceptReply was called without receiving a matching request 467
+2026-04-13 16:50:45.306 [warning] RequestStore#acceptReply was called without receiving a matching request 468
+2026-04-13 16:50:45.306 [warning] RequestStore#acceptReply was called without receiving a matching request 469
+2026-04-13 16:50:45.306 [warning] RequestStore#acceptReply was called without receiving a matching request 470
+2026-04-13 16:50:45.306 [warning] RequestStore#acceptReply was called without receiving a matching request 471
+2026-04-13 16:50:45.306 [warning] RequestStore#acceptReply was called without receiving a matching request 472
+2026-04-13 16:50:45.306 [warning] RequestStore#acceptReply was called without receiving a matching request 473
+2026-04-13 16:50:46.263 [warning] RequestStore#acceptReply was called without receiving a matching request 474
+2026-04-13 16:50:46.263 [warning] RequestStore#acceptReply was called without receiving a matching request 475
+2026-04-13 16:50:46.263 [warning] RequestStore#acceptReply was called without receiving a matching request 476
+2026-04-13 16:50:46.263 [warning] RequestStore#acceptReply was called without receiving a matching request 477
+2026-04-13 16:50:46.263 [warning] RequestStore#acceptReply was called without receiving a matching request 478
+2026-04-13 16:50:46.263 [warning] RequestStore#acceptReply was called without receiving a matching request 479
+2026-04-13 16:50:46.263 [warning] RequestStore#acceptReply was called without receiving a matching request 480
+2026-04-13 16:50:46.263 [warning] RequestStore#acceptReply was called without receiving a matching request 481
+2026-04-13 16:50:46.263 [warning] RequestStore#acceptReply was called without receiving a matching request 482
+2026-04-13 16:50:46.264 [warning] RequestStore#acceptReply was called without receiving a matching request 483
+2026-04-13 16:50:46.264 [warning] RequestStore#acceptReply was called without receiving a matching request 484
+2026-04-13 16:50:48.236 [warning] RequestStore#acceptReply was called without receiving a matching request 485
+2026-04-13 16:50:48.237 [warning] RequestStore#acceptReply was called without receiving a matching request 486
+2026-04-13 16:50:48.237 [warning] RequestStore#acceptReply was called without receiving a matching request 487
+2026-04-13 16:50:48.238 [warning] RequestStore#acceptReply was called without receiving a matching request 488
+2026-04-13 16:50:48.238 [warning] RequestStore#acceptReply was called without receiving a matching request 489
+2026-04-13 16:50:48.238 [warning] RequestStore#acceptReply was called without receiving a matching request 490
+2026-04-13 16:50:48.239 [warning] RequestStore#acceptReply was called without receiving a matching request 491
+2026-04-13 16:50:48.239 [warning] RequestStore#acceptReply was called without receiving a matching request 492
+2026-04-13 16:50:48.239 [warning] RequestStore#acceptReply was called without receiving a matching request 493
+2026-04-13 16:50:48.239 [warning] RequestStore#acceptReply was called without receiving a matching request 494
+2026-04-13 16:50:48.239 [warning] RequestStore#acceptReply was called without receiving a matching request 495
+2026-04-13 16:57:50.665 [warning] RequestStore#acceptReply was called without receiving a matching request 496
+2026-04-13 16:57:50.665 [warning] RequestStore#acceptReply was called without receiving a matching request 497
+2026-04-13 16:57:50.665 [warning] RequestStore#acceptReply was called without receiving a matching request 498
+2026-04-13 16:57:50.665 [warning] RequestStore#acceptReply was called without receiving a matching request 499
+2026-04-13 16:57:50.665 [warning] RequestStore#acceptReply was called without receiving a matching request 500
+2026-04-13 16:57:50.665 [warning] RequestStore#acceptReply was called without receiving a matching request 501
+2026-04-13 16:57:50.666 [warning] RequestStore#acceptReply was called without receiving a matching request 502
+2026-04-13 16:57:50.666 [warning] RequestStore#acceptReply was called without receiving a matching request 503
+2026-04-13 16:57:50.666 [warning] RequestStore#acceptReply was called without receiving a matching request 504
+2026-04-13 16:57:50.666 [warning] RequestStore#acceptReply was called without receiving a matching request 505
+2026-04-13 16:57:50.666 [warning] RequestStore#acceptReply was called without receiving a matching request 506
+2026-04-13 16:58:45.653 [warning] RequestStore#acceptReply was called without receiving a matching request 507
+2026-04-13 16:58:45.653 [warning] RequestStore#acceptReply was called without receiving a matching request 508
+2026-04-13 16:58:45.654 [warning] RequestStore#acceptReply was called without receiving a matching request 509
+2026-04-13 16:58:45.654 [warning] RequestStore#acceptReply was called without receiving a matching request 510
+2026-04-13 16:58:45.654 [warning] RequestStore#acceptReply was called without receiving a matching request 511
+2026-04-13 16:58:45.654 [warning] RequestStore#acceptReply was called without receiving a matching request 512
+2026-04-13 16:58:45.654 [warning] RequestStore#acceptReply was called without receiving a matching request 513
+2026-04-13 16:58:45.655 [warning] RequestStore#acceptReply was called without receiving a matching request 514
+2026-04-13 16:58:45.655 [warning] RequestStore#acceptReply was called without receiving a matching request 515
+2026-04-13 16:58:45.655 [warning] RequestStore#acceptReply was called without receiving a matching request 516
+2026-04-13 16:58:45.655 [warning] RequestStore#acceptReply was called without receiving a matching request 517
+2026-04-13 16:59:57.308 [warning] RequestStore#acceptReply was called without receiving a matching request 518
+2026-04-13 16:59:57.308 [warning] RequestStore#acceptReply was called without receiving a matching request 519
+2026-04-13 16:59:57.308 [warning] RequestStore#acceptReply was called without receiving a matching request 520
+2026-04-13 16:59:57.308 [warning] RequestStore#acceptReply was called without receiving a matching request 521
+2026-04-13 16:59:57.308 [warning] RequestStore#acceptReply was called without receiving a matching request 522
+2026-04-13 16:59:57.308 [warning] RequestStore#acceptReply was called without receiving a matching request 523
+2026-04-13 16:59:57.308 [warning] RequestStore#acceptReply was called without receiving a matching request 524
+2026-04-13 16:59:57.308 [warning] RequestStore#acceptReply was called without receiving a matching request 525
+2026-04-13 16:59:57.308 [warning] RequestStore#acceptReply was called without receiving a matching request 526
+2026-04-13 16:59:57.308 [warning] RequestStore#acceptReply was called without receiving a matching request 527
+2026-04-13 16:59:57.308 [warning] RequestStore#acceptReply was called without receiving a matching request 528
+2026-04-13 17:00:16.032 [warning] RequestStore#acceptReply was called without receiving a matching request 529
+2026-04-13 17:00:16.032 [warning] RequestStore#acceptReply was called without receiving a matching request 530
+2026-04-13 17:00:16.032 [warning] RequestStore#acceptReply was called without receiving a matching request 531
+2026-04-13 17:00:16.032 [warning] RequestStore#acceptReply was called without receiving a matching request 532
+2026-04-13 17:00:16.032 [warning] RequestStore#acceptReply was called without receiving a matching request 533
+2026-04-13 17:00:16.032 [warning] RequestStore#acceptReply was called without receiving a matching request 534
+2026-04-13 17:00:16.032 [warning] RequestStore#acceptReply was called without receiving a matching request 535
+2026-04-13 17:00:16.032 [warning] RequestStore#acceptReply was called without receiving a matching request 536
+2026-04-13 17:00:16.032 [warning] RequestStore#acceptReply was called without receiving a matching request 537
+2026-04-13 17:00:16.032 [warning] RequestStore#acceptReply was called without receiving a matching request 538
+2026-04-13 17:00:16.032 [warning] RequestStore#acceptReply was called without receiving a matching request 539
+2026-04-13 17:01:12.107 [warning] RequestStore#acceptReply was called without receiving a matching request 540
+2026-04-13 17:01:12.108 [warning] RequestStore#acceptReply was called without receiving a matching request 541
+2026-04-13 17:01:12.108 [warning] RequestStore#acceptReply was called without receiving a matching request 542
+2026-04-13 17:01:12.108 [warning] RequestStore#acceptReply was called without receiving a matching request 543
+2026-04-13 17:01:12.108 [warning] RequestStore#acceptReply was called without receiving a matching request 544
+2026-04-13 17:01:12.108 [warning] RequestStore#acceptReply was called without receiving a matching request 545
+2026-04-13 17:01:12.108 [warning] RequestStore#acceptReply was called without receiving a matching request 546
+2026-04-13 17:01:12.108 [warning] RequestStore#acceptReply was called without receiving a matching request 547
+2026-04-13 17:01:12.108 [warning] RequestStore#acceptReply was called without receiving a matching request 548
+2026-04-13 17:01:12.108 [warning] RequestStore#acceptReply was called without receiving a matching request 549
+2026-04-13 17:01:12.108 [warning] RequestStore#acceptReply was called without receiving a matching request 550

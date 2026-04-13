@@ -1,0 +1,10 @@
+[2026-04-13T16:50:46.212Z] [INFO]: Telemetry is now enabled
+[2026-04-13T16:50:46.219Z] [INFO]: Launching Oracle Java SE Language Server with default system JDK and userdir /config/data/User/workspaceStorage/a784126-1/Oracle.oracle-java/userdir
+[2026-04-13T16:50:46.234Z] [INFO]: Language Client: Starting
+[2026-04-13T16:50:46.235Z] [INFO]: LSP server launching: 653724
+[2026-04-13T16:50:46.236Z] [INFO]: LSP server user directory: /config/data/User/workspaceStorage/a784126-1/Oracle.oracle-java/userdir
+Cannot find java. Please use the --jdkhome switch.
+[2026-04-13T16:50:46.707Z] [ERROR]: Cannot find org.netbeans.modules.java.lsp.server in the log!
+[2026-04-13T16:50:46.707Z] [INFO]: Please refer to troubleshooting section for more info: https://github.com/oracle/javavscode/blob/main/README.md#troubleshooting
+[2026-04-13T16:50:46.707Z] [INFO]: Request to kill LSP server.
+[2026-04-13T16:50:46.707Z] [INFO]: Killing LSP server 653724
