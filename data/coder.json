@@ -1,0 +1,9 @@
+{
+  "query": {
+    "folder": "/config"
+  },
+  "update": {
+    "checked": 1775957516466,
+    "version": "4.115.0"
+  }
+}

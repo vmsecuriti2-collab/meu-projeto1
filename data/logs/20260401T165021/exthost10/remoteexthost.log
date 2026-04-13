@@ -1,0 +1,18 @@
+2026-04-12 23:54:30.988 [info] Extension host with pid 500298 started
+2026-04-12 23:54:30.998 [info] Lock '/config/data/User/workspaceStorage/-649ec514/vscode.lock': Lock acquired.
+2026-04-12 23:54:31.204 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-04-12 23:54:31.205 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-04-12 23:54:31.351 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-04-12 23:54:31.439 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-04-12 23:54:31.439 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-04-12 23:54:31.770 [info] Eager extensions activated
+2026-04-12 23:54:31.770 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-04-12 23:54:31.771 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 00:39:56.465 [info] ExtensionService#_doActivateExtension Anthropic.claude-code, startup: false, activationEvent: 'onStartupFinished'
+2026-04-13 00:40:00.285 [info] ExtensionService#_doActivateExtension vscode.tunnel-forwarding, startup: false, activationEvent: 'onTunnel'
+2026-04-13 00:59:32.234 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-04-13 00:59:32.234 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-04-13 00:59:32.234 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-04-13 01:05:31.253 [info] Extension host terminating: received terminate message from renderer
+2026-04-13 01:05:31.254 [info] Lock '/config/data/User/workspaceStorage/-649ec514/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2026-04-13 01:05:31.295 [info] Extension host with pid 500298 exiting with code 0

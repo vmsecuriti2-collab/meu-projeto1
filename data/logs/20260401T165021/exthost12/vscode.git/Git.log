@@ -1,0 +1,77 @@
+2026-04-13 01:05:37.703 [info] [main] Log level: Info
+2026-04-13 01:05:37.703 [info] [main] Validating found git in: "git"
+2026-04-13 01:05:37.703 [info] [main] Using git "2.43.0" from "git"
+2026-04-13 01:05:37.703 [info] [Model][doInitialScan] Initial repository scan started
+2026-04-13 01:05:37.703 [info] > git rev-parse --show-toplevel [3ms]
+2026-04-13 01:05:37.703 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:05:37.703 [info] > git rev-parse --show-toplevel [3ms]
+2026-04-13 01:05:37.703 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:05:37.703 [info] > git rev-parse --show-toplevel [8ms]
+2026-04-13 01:05:37.703 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:05:37.703 [info] > git rev-parse --show-toplevel [3ms]
+2026-04-13 01:05:37.703 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:05:37.703 [info] > git rev-parse --show-toplevel [3ms]
+2026-04-13 01:05:37.703 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:05:37.704 [info] > git rev-parse --show-toplevel [4ms]
+2026-04-13 01:05:37.704 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:05:37.710 [info] > git rev-parse --show-toplevel [1ms]
+2026-04-13 01:05:37.710 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:05:37.714 [info] > git rev-parse --show-toplevel [1ms]
+2026-04-13 01:05:37.714 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:05:37.719 [info] > git rev-parse --show-toplevel [2ms]
+2026-04-13 01:05:37.719 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:05:37.722 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-04-13 01:05:37.727 [info] > git rev-parse --show-toplevel [2ms]
+2026-04-13 01:05:37.727 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:05:38.093 [info] > git rev-parse --show-toplevel [3ms]
+2026-04-13 01:05:38.093 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:08:13.298 [info] > git rev-parse --show-toplevel [5ms]
+2026-04-13 01:08:13.298 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:08:15.078 [info] > git rev-parse --show-toplevel [1ms]
+2026-04-13 01:08:15.079 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:26:21.148 [info] > git rev-parse --show-toplevel [3ms]
+2026-04-13 01:26:21.148 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-04-13 01:27:02.171 [info] > git init -b main [50ms]
+2026-04-13 01:27:02.181 [info] > git rev-parse --show-toplevel [4ms]
+2026-04-13 01:27:02.209 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [21ms]
+2026-04-13 01:27:02.330 [info] [Model][openRepository] Opened repository (path): /config
+2026-04-13 01:27:02.330 [info] [Model][openRepository] Opened repository (real path): /config
+2026-04-13 01:27:02.330 [info] [Model][openRepository] Opened repository (kind): repository
+2026-04-13 01:27:02.356 [info] [Git][getRemotes] No remotes found in the git config file
+2026-04-13 01:27:02.358 [info] > git config --get commit.template [11ms]
+2026-04-13 01:27:02.359 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-04-13 01:27:02.359 [warning] [Git][getBranch] No such branch: main
+2026-04-13 01:27:02.380 [info] > git status -z -uall [15ms]
+2026-04-13 01:27:02.382 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2026-04-13 01:27:02.403 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2026-04-13 01:27:02.403 [warning] [Git][getBranch] No such branch: main
+2026-04-13 01:27:02.403 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2026-04-13 01:27:02.406 [info] > git config --get commit.template [4ms]
+2026-04-13 01:27:02.410 [info] [Git][getRemotes] No remotes found in the git config file
+2026-04-13 01:27:02.414 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-04-13 01:27:02.414 [warning] [Git][getBranch] No such branch: main
+2026-04-13 01:27:02.487 [info] > git status -z -uall [67ms]
+2026-04-13 01:27:02.487 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [60ms]
+2026-04-13 01:27:03.031 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [7ms]
+2026-04-13 01:27:03.032 [info] fatal: bad revision 'refs/heads/main'
+2026-04-13 01:27:03.032 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2026-04-13 01:27:03.616 [info] > git check-ignore -v -z --stdin [2ms]
