@@ -1,0 +1,24 @@
+# Credenciais e dados sensíveis
+.claude/.credentials.json
+.claude/history.jsonl
+.claude/sessions/
+.claude/backups/
+.claude/cache/
+.claude/file-history/
+.claude/projects/
+
+# Logs npm
+.npm/_logs/
+
+# Dados voláteis de runtime
+.local/share/code-server/coder-logs/
+.local/share/code-server/heartbeat
+data/logs/
+data/coder.json
+
+# Repositórios embutidos (gerenciar separadamente)
+.nvm/
+meu-projeto/
+
+# Cache
+.cache/
