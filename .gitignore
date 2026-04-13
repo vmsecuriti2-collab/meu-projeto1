@@ -16,8 +16,9 @@
 data/logs/
 data/coder.json
 
-# Extensões do VS Code (binários grandes, instalados automaticamente)
+# Extensões do VS Code e pacotes VSIX (binários grandes, instalados automaticamente)
 extensions/
+data/CachedExtensionVSIXs/
 
 # Repositórios embutidos (gerenciar separadamente)
 .nvm/
