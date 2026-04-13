@@ -16,6 +16,9 @@
 data/logs/
 data/coder.json
 
+# Extensões do VS Code (binários grandes, instalados automaticamente)
+extensions/
+
 # Repositórios embutidos (gerenciar separadamente)
 .nvm/
 meu-projeto/
