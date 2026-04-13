@@ -22,3 +22,4 @@ meu-projeto/
 
 # Cache
 .cache/
+.npm/_cacache/
